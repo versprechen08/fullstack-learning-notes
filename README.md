@@ -25,6 +25,27 @@ A comprehensive guide compiled from hands-on ticket work (LQ-26, LQ-105, LQ-141)
 | 13 | Git Workflow | Branch strategy, commit conventions, merge conflict resolution |
 | 14 | CI/CD Pipeline | GitHub Actions, lint/type-check/test/coverage, self-hosted runners |
 
+### [File Upload Deep Dive](./file-upload-deep-dive.md)
+
+A deep dive into building a full-stack file upload feature with S3 presigned URLs, compiled from the Single File Upload Flow ticket.
+
+| # | Topic | Key Concepts |
+|---|-------|-------------|
+| 1 | S3 & Presigned URLs | S3/MinIO, presigned upload flow (3-step), fileKey, document registration |
+| 2 | TypeScript `Record` | `Record<K, V>`, utility types comparison (`Partial`, `Pick`, `Omit`) |
+| 3 | MIME Types | MIME ↔ extension mapping, browser `file.type`, `<input accept>` |
+| 4 | Zod Advanced | `.refine()`, `z.nativeEnum()`, `safeParse` vs `parse`, `z.infer` |
+| 5 | Barrel Exports | `index.ts` pattern, monorepo package consumption, `.js` extension |
+| 6 | NestJS DI — Symbol | `@Inject(Symbol)`, interface injection, `@Global()` modules |
+| 7 | Atomic DB Updates | `createQueryBuilder`, SQL expression in `.set()`, race condition prevention |
+| 8 | NestJS Guards & Roles | `@UseGuards`, `@Roles`, hierarchy-based RolesGuard, `@CurrentUser` |
+| 9 | NestJS Modules | `forFeature`, `imports`/`providers`/`exports`, AppModule registration |
+| 10 | TanStack Query Mutations | `mutate` vs `mutateAsync`, `invalidateQueries`, orchestrating multi-step |
+| 11 | XHR vs fetch | Upload progress tracking, `xhr.upload.progress`, Promise wrapping |
+| 12 | Drag and Drop | `dragover`/`dragleave`/`drop`, `preventDefault`, hidden file input + ref |
+| 13 | Frontend RBAC | Conditional rendering, `&&` short-circuit, dual protection (UI + API) |
+| 14 | Testing Tricks | `overrideGuard`, `vi.hoisted`, `getByRole` vs `queryByRole` |
+
 ## Tech Stack Covered
 
 - **Frontend:** React 19, Vite, Tailwind CSS 4, TanStack Query v5, react-hook-form, Zustand, shadcn/ui
